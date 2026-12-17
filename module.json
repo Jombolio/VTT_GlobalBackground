@@ -6,7 +6,7 @@
   "compatibility": { "minimum": "13", "maximum": "14" },
   "authors": [{ "name": "Jamie" }],
   "esmodules": ["scripts/main.js"],
-  "url": "https://github.com/Jombolio/VTT_GlobalBackground",
-  "manifest": "https://raw.githubusercontent.com/Jombolio/VTT_GlobalBackground/main/module.json",
-  "download": "https://raw.githubusercontent.com/Jombolio/VTT_GlobalBackground/main/dist/global-scene-background.zip"
+  "url": "https://git.jombo.uk/Jombo/VTT_GlobalBackground",
+  "manifest": "https://git.jombo.uk/Jombo/VTT_GlobalBackground/raw/branch/main/module.json",
+  "download": "https://git.jombo.uk/Jombo/VTT_GlobalBackground/raw/branch/main/dist/global-scene-background.zip"
 }

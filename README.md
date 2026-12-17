@@ -10,7 +10,7 @@ A system-independent Foundry VTT module targeting versions 13 and 14. A GM selec
 2. Paste this into the **Manifest URL** field at the bottom and click **Install**:
 
    ```
-   https://raw.githubusercontent.com/Jombolio/VTT_GlobalBackground/main/module.json
+   https://git.jombo.uk/Jombo/VTT_GlobalBackground/raw/branch/main/module.json
    ```
 
 Foundry will offer updates automatically when the `version` in that manifest is bumped.
@@ -36,7 +36,7 @@ The module starts disabled so installing it does not immediately overwrite exist
 
 1. Bump `version` in `module.json`.
 2. Rebuild `dist/global-scene-background.zip` with `module.json`, `scripts/` and `README.md` at the zip root (no wrapping folder).
-3. Commit and push to `main`. Installed copies will see the update on their next check.
+3. Commit and push to `main` on Gitea first, then GitHub. Installed copies will see the update on their next check.
 
 ## Validation
 
